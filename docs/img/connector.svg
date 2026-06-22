@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+  <defs>
+    <style>
+      .title{font-size:20px;font-weight:700;fill:#11151c}
+      .sub{font-size:12px;fill:#6b7686}
+      .pinlbl{font-size:13px;font-weight:700}
+      .cap{font-size:12px;fill:#3a4456}
+      .mono{font-family:ui-monospace,Menlo,monospace;font-size:12px;fill:#1d2430}
+      .lead{stroke:#9aa6b6;stroke-width:1.4;fill:none}
+    </style>
+  </defs>
+  <rect width="760" height="470" fill="#ffffff"/>
+  <text x="380" y="40" text-anchor="middle" class="title">Conector de diagnóstico — Bajaj Pulsar FI</text>
+  <text x="380" y="62" text-anchor="middle" class="sub">acople sellado bajo asiento / tapa lateral · identificar con multímetro</text>
+
+  <!-- connector housing -->
+  <rect x="70" y="120" width="300" height="180" rx="20" fill="#23262b" stroke="#0c0d0f" stroke-width="3"/>
+  <rect x="86" y="138" width="268" height="144" rx="12" fill="#15171b" stroke="#000" stroke-width="1.5"/>
+  <text x="220" y="330" text-anchor="middle" class="sub">cara del conector (vista frontal)</text>
+
+  <!-- 3 sockets -->
+  <!-- K-Line -->
+  <circle cx="150" cy="210" r="26" fill="#2a2d33" stroke="#7c3aed" stroke-width="4"/>
+  <circle cx="150" cy="210" r="9" fill="#0a0a0a"/>
+  <text x="150" y="174" text-anchor="middle" class="pinlbl" fill="#7c3aed">K-Line</text>
+  <!-- +12V -->
+  <circle cx="220" cy="210" r="26" fill="#2a2d33" stroke="#dc2626" stroke-width="4"/>
+  <circle cx="220" cy="210" r="9" fill="#0a0a0a"/>
+  <text x="220" y="174" text-anchor="middle" class="pinlbl" fill="#dc2626">+12 V</text>
+  <!-- GND -->
+  <circle cx="290" cy="210" r="26" fill="#2a2d33" stroke="#cbd3df" stroke-width="4"/>
+  <circle cx="290" cy="210" r="9" fill="#0a0a0a"/>
+  <text x="290" y="174" text-anchor="middle" class="pinlbl" fill="#5a6678">GND</text>
+
+  <text x="70" y="372" class="sub" font-style="italic">El pinout/orden real varía: no te fíes del color del cable.</text>
+  <text x="70" y="392" class="sub" font-style="italic">Verifica contra el diagrama del manual de servicio antes de conectar 12 V.</text>
+
+  <!-- identification card -->
+  <rect x="410" y="110" width="300" height="300" rx="12" fill="#f7f9fc" stroke="#d6deea" stroke-width="1.5"/>
+  <text x="430" y="138" class="cap" font-weight="700" fill="#1d2430">Identificación (switch en ON, motor apagado)</text>
+
+  <circle cx="438" cy="170" r="6" fill="#cbd3df"/>
+  <text x="454" y="166" class="cap" font-weight="700">GND</text>
+  <text x="454" y="184" class="mono">continuidad con chasis → 0 Ω</text>
+
+  <circle cx="438" cy="222" r="6" fill="#dc2626"/>
+  <text x="454" y="218" class="cap" font-weight="700">+12 V</text>
+  <text x="454" y="236" class="mono">≈ 12.6 V respecto a GND</text>
+  <text x="454" y="254" class="mono">entrega corriente (fuente)</text>
+
+  <circle cx="438" cy="292" r="6" fill="#7c3aed"/>
+  <text x="454" y="288" class="cap" font-weight="700">K-Line</text>
+  <text x="454" y="306" class="mono">reposa ~12 V (pull-up ECU)</text>
+  <text x="454" y="324" class="mono">NO entrega corriente bajo carga</text>
+  <text x="454" y="342" class="mono">→ así se distingue del +12 V</text>
+
+  <text x="430" y="386" class="sub">⚠ Comparte siempre GND entre scanner y moto.</text>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+  <defs>
+    <pattern id="perf" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#1f6b46"/>
+      <circle cx="7" cy="7" r="1.6" fill="#0d3b27"/>
+    </pattern>
+    <style>
+      .title{font-size:20px;font-weight:700;fill:#11151c}
+      .sub{font-size:12px;fill:#6b7686}
+      .mod{font-size:12px;fill:#ffffff;font-weight:700}
+      .mods{font-size:10px;fill:#cdd7e6}
+      .cap{font-size:11px;fill:#3a4456;font-family:ui-monospace,Menlo,monospace}
+      .lead{stroke:#9aa6b6;stroke-width:1.4;fill:none}
+    </style>
+  </defs>
+
+  <rect width="880" height="560" fill="#ffffff"/>
+  <text x="440" y="40" text-anchor="middle" class="title">Prototipo — adaptador K-Line ensamblado</text>
+  <text x="440" y="62" text-anchor="middle" class="sub">vista superior · perfboard en caja · ~ no a escala</text>
+
+  <!-- enclosure -->
+  <rect x="60" y="90" width="700" height="420" rx="18" fill="#efece4" stroke="#5b5b5b" stroke-width="3"/>
+  <rect x="60" y="90" width="700" height="420" rx="18" fill="none" stroke="#cfcabd" stroke-width="1"/>
+  <text x="72" y="500" class="cap" fill="#8a8475">caja ABS</text>
+
+  <!-- perfboard -->
+  <rect x="92" y="120" width="560" height="360" rx="6" fill="url(#perf)" stroke="#0d3b27" stroke-width="2"/>
+
+  <!-- ESP32 dev board -->
+  <rect x="120" y="160" width="200" height="290" rx="6" fill="#22397f" stroke="#16265a" stroke-width="2"/>
+  <rect x="150" y="150" width="140" height="22" rx="3" fill="#9aa0a6"/>            <!-- USB shield -->
+  <text x="220" y="190" text-anchor="middle" class="mod">ESP32 DevKit</text>
+  <text x="220" y="206" text-anchor="middle" class="mods">WROOM-32</text>
+  <!-- header pin rows -->
+  <g fill="#d4af37">
+    <rect x="126" y="220" width="8" height="210"/><rect x="306" y="220" width="8" height="210"/>
+  </g>
+  <!-- BOOT button -->
+  <rect x="200" y="412" width="40" height="26" rx="3" fill="#1a1a1a" stroke="#000"/>
+  <text x="220" y="429" text-anchor="middle" class="mods">BOOT</text>
+  <!-- status LED -->
+  <circle cx="270" cy="425" r="7" fill="#ffd23f" stroke="#7a5b00"/>
+
+  <!-- L9637D breakout -->
+  <rect x="372" y="160" width="150" height="110" rx="5" fill="#15203a" stroke="#0a1124" stroke-width="2"/>
+  <text x="447" y="200" text-anchor="middle" class="mod">L9637D</text>
+  <text x="447" y="216" text-anchor="middle" class="mods">transceiver K-Line</text>
+  <rect x="430" y="225" width="34" height="22" rx="2" fill="#0a0a0a"/>            <!-- SO-8 -->
+
+  <!-- passives -->
+  <rect x="540" y="175" width="44" height="14" rx="3" fill="#d8c9a3" stroke="#a08b5a"/>
+  <text x="562" y="170" text-anchor="middle" class="cap">510 Ω</text>
+  <rect x="540" y="205" width="22" height="22" rx="3" fill="#1f4a8a"/>
+  <text x="585" y="221" class="cap">1 nF</text>
+
+  <!-- buck -->
+  <rect x="372" y="300" width="160" height="120" rx="5" fill="#0b3a66" stroke="#062642" stroke-width="2"/>
+  <text x="452" y="352" text-anchor="middle" class="mod">Buck 12 → 5 V</text>
+  <text x="452" y="368" text-anchor="middle" class="mods">MP1584 / LM2596</text>
+  <rect x="392" y="378" width="18" height="18" rx="9" fill="#b08d57"/>             <!-- inductor -->
+  <rect x="495" y="378" width="14" height="22" rx="2" fill="#2a2a2a"/>              <!-- pot -->
+
+  <!-- fuse + diode near 12V entry -->
+  <rect x="558" y="300" width="74" height="26" rx="4" fill="#fff" stroke="#b91c1c"/>
+  <text x="595" y="317" text-anchor="middle" class="cap" fill="#b91c1c">Fusible 1A</text>
+  <rect x="558" y="336" width="74" height="24" rx="4" fill="#fff" stroke="#b91c1c"/>
+  <text x="595" y="352" text-anchor="middle" class="cap" fill="#b91c1c">1N4007</text>
+
+  <!-- USB cable out (debug) -->
+  <path d="M220,150 V70 H120" stroke="#555" stroke-width="6" fill="none"/>
+  <rect x="92" y="60" width="34" height="20" rx="3" fill="#9aa0a6"/>
+  <text x="138" y="58" class="cap">USB (debug · 115200)</text>
+
+  <!-- pigtail to moto (right side, 3 wires) -->
+  <path d="M634,225 H720" stroke="#7c3aed" stroke-width="5" fill="none"/>
+  <path d="M634,255 H720" stroke="#dc2626" stroke-width="5" fill="none"/>
+  <path d="M634,285 H720" stroke="#333" stroke-width="5" fill="none"/>
+  <rect x="720" y="210" width="34" height="92" rx="5" fill="#222" stroke="#000"/>
+  <text x="737" y="200" text-anchor="middle" class="cap" fill="#1d2430" font-weight="700">a la moto</text>
+  <text x="762" y="229" class="cap" fill="#7c3aed">K</text>
+  <text x="762" y="259" class="cap" fill="#b91c1c">+12V</text>
+  <text x="762" y="289" class="cap" fill="#333">GND</text>
+
+  <!-- callouts -->
+  <path class="lead" d="M220,438 L150,520"/>
+  <text x="150" y="535" text-anchor="middle" class="cap">BOOT: conectar / ver / desconectar</text>
+  <path class="lead" d="M277,425 L360,520"/>
+  <text x="380" y="535" text-anchor="middle" class="cap">LED estado (GPIO2)</text>
+</svg>
